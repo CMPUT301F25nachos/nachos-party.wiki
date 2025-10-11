@@ -1,7 +1,5 @@
 ## Meeting minutes for all nachos team meetings
 
-Below are all recorded meeting minutes. Click each dropdown to expand details.
-
 <details>
 <summary><strong>Meeting 1 – October 11, 2025</strong></summary>
 
