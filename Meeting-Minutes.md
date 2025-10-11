@@ -9,28 +9,30 @@ Below are all recorded meeting minutes. Click each dropdown to expand details.
 Attendees: Ash, Rayyan, Samuel, Seb, Reon, Darius 
 </br>
 
+---
+
 **Agenda**
 - Review progress on backlog  
 - Plan for upcoming deliverables (story points, halfway milestones, documentation, and design tasks)
 
 **Discussion & Notes Discussion & Notes**
 
-1. **Backlog Completion**  
+1. Backlog Completion
    - Reon and Rayyan finished the backlog during the lab session.
 
-2. **Story Points**  
+2. Story Points  
    - Team needs to assign sizes in **story points** to all backlog items for better sprint planning and tracking.
 
-3. **Halfway Point Preparation**  
+3. Halfway Point Preparation 
    - Establish **halfway point markers** to track progress and ensure milestones are met.
 
-4. **Documentation**  
+4. Documentation 
    - Begin drafting and maintaining the **Project Wiki** and **README** to keep project details clear and accessible.
 
-5. **Design Tasks Distribution**  
+5. Design Tasks Distribution  
    - The design workload will be divided as follows:  
-     - **UI Design & Mockups:** Ash and Darius  
-     - **CRC Cards:** Reon and Samuel  
+     - UI Design & Mockups: Ash and Darius  
+     - CRC Cards: Reon and Samuel  
 
 **Action Items**
 
