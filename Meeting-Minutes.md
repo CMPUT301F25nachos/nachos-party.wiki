@@ -50,6 +50,31 @@ Attendees: Ash, Rayyan, Samuel, Seb, Reon, Darius
 <details>
 <summary><strong>Meeting 2 – October 16, 2025</strong></summary>
 
+- Confirmed backlog had all user stores
+- CRC cards look good
+- Getting more members on storyboard
+- Add user story ids to relevant screens on storyboard
+
+## Project Part 3 Brief
+- 10 deliverables
+- Documentation: make sure to have JavaDocs for methods and comments
+- Every single user story needs a test case
+- UML is due for pt 3
+- Keep backlog updated
+- Update storyboard with new UI changes when developing
+- Sprint planning: what's high/low priority, who's doing what
+- Add sprint planning tab to wiki 
+- Sprint planning should have deadlines
+- Demo after project 3 deadline (date will be refined closer to)
+- General tips: keep user stories assigned to individuals - have individuals do both the front and back end for a given story
+- TODO: everyone work on storyboards
+
+
+</details>
+
+<details>
+<summary><strong>Meeting 3 – October 21, 2025</strong></summary>
+
 *(Future meeting notes go here...)*
 
 </details>
