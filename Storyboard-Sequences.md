@@ -8,4 +8,3 @@
 [[https://github.com/CMPUT301F25nachos/nachos-party/blob/main/storyboards/admin-storyboard.png|alt=adminboard]]
 
 ## User View Storyboard
-[[https://github.com/CMPUT301F25nachos/nachos-party/blob/main/storyboards/user-storyboard.png|alt=userboard]]
