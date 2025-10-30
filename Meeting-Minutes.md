@@ -79,3 +79,17 @@ Attendees: Ash, Rayyan, Samuel, Seb, Reon, Darius
 
 </details>
 
+<details>
+<summary><strong>Meeting 4 – October 30, 2025</strong></summary>
+
+- Some user stories are complete, getting feedback from TA
+- TA will clone project on due date for post-reading week demo
+- During demo each member will demo their portion of the stories
+- There will be a field implemented in users in the DB indicating their notification preferences
+- Make new tab in wiki for project 3 where any screenshots/media pertaining to this section will go (UML, Storyboard)
+- Remember to add sprint planning (Nina provided a template/guide to help). Is basically the designations already laid out in the backlog, but we need to re-format this on a sub-page
+
+
+</details>
+
+
