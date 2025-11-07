@@ -5,7 +5,7 @@
 - US 01.02.01 assigned to Sebastian
 - US 01.02.02 assigned to Sebastian
 - US 01.07.01 assigned to Sebastian
-<\details>
+</details>
 
 
 
@@ -22,7 +22,7 @@
 - US 02.02.01 assigned to Reon
 - US 02.05.02 assigned to Reon
 
-<\details>
+</details>
 
 <details>
 <summary><strong>Week 3: November 2nd - November 8th</strong></summary>
@@ -43,5 +43,5 @@
 - Storyboards assigned to Ash
 - UML assigned to Samuel
 
-<\details>
+</details>
 
