@@ -110,7 +110,7 @@ Attendees: Ash, Rayyan, Samuel, Seb, Reon, Darius
 - Add back buttons to menus that are relying on swipes
 - Make it look better (don't use the default buttons)
 - Change the color from the default
-- Need test cases for every test case
+- Need test cases for every user story
 
 </details>
 
