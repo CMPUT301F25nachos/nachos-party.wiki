@@ -93,3 +93,25 @@ Attendees: Ash, Rayyan, Samuel, Seb, Reon, Darius
 </details>
 
 
+<details>
+<summary><strong>Meeting 5 – November 06, 2025</strong></summary>
+
+## Part 4
+- Address feedback from part 4
+- Javadocs
+- Test cases
+- Demo: everyone needs a line
+- Demo has to be under 4 minutes
+- You do not have to show everything in the app, just show what you can in the time limit
+- Make part 3 tab + sprint planning tab 
+
+## Fixes
+- Fix admin so it only shows to users/device IDs with ID (admins need to be identified by device ID)
+- Add back buttons to menus that are relying on swipes
+- Make it look better (don't use the default buttons)
+- Change the color from the default
+- Need test cases for every test case
+
+</details>
+
+
