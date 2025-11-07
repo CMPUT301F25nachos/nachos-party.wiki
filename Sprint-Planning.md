@@ -5,7 +5,6 @@
 - US 01.02.01 assigned to Sebastian
 - US 01.02.02 assigned to Sebastian
 - US 01.07.01 assigned to Sebastian
-
 <\details>
 
 
