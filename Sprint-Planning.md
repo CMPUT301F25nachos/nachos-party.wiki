@@ -1,6 +1,5 @@
 <details>
 <summary><strong>Week 1: October 19th - October 25th</strong></summary>
----
 **Assignments**
 - US 01.02.01 assigned to Sebastian
 - US 01.02.02 assigned to Sebastian
