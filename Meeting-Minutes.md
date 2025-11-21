@@ -115,3 +115,20 @@ Attendees: Ash, Rayyan, Samuel, Seb, Reon, Darius
 </details>
 
 
+<details>
+<summary><strong>Meeting 6 - November 20, 2025</summary></strong>
+- Going over splitting up tasks
+
+## Part 3 Demo Feedback
+- Change enrolled/selected/waitlist user to display their name instead of their ID
+- Old accepted notifications re-appear when a new one is sent
+- Recall that UI needs updates
+
+## Part 4 Overview
+- Everything needs to be complete (all 46 stories)
+- Demo is exactly 3 minutes for presentation, 1 minute for setup, 1 minute for questions (5 minutes total)
+- Demo should show "the coolest parts" (ex. don't show reg that's sooo boring)
+- Ideally everyone speaks
+- Relative quality is a component (is it going the "extra mile" or is it going the bare-minimum) 
+
+</details>
