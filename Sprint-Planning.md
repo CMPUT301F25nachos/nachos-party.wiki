@@ -46,3 +46,13 @@
 
 </details>
 
+
+<details>
+<summary><strong>Week 4: November 16th - November 22nd</strong></summary>
+- Samu will handle US 02.06.04 immediately
+- Seb will start soon after on user stories
+- Everyone else is flexible over the next week or two
+- Ash starting next week
+
+</details>
+
