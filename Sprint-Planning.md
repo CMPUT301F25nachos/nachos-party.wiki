@@ -57,7 +57,7 @@
 </details>
 
 <details>
-<summary><strong>Week 5: November 23rd - November 30th</strong><summary>
+<summary><strong>Week 5: November 23rd - November 30th</strong></summary>
 - Everyone finishing their assigned user stories
 - Rayyan making sure notifications disappear after being removed from an event
     - Rayyan is also adding functionality to ensure users don't appear in both "selected" and "enrolled"
