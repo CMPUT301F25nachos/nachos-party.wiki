@@ -251,3 +251,16 @@ Attendees: Ash, Rayyan, Samuel, Seb, Reon, Darius
 - Relative quality is a component (is it going the "extra mile" or is it going the bare-minimum) 
 
 </details>
+
+<details>
+<summary><strong>Meeting 6 - November 27, 2025</summary></strong>
+## Dev Planning
+- Darius rewrote splash activity so users are properly kicked off the app after being removed by admin
+- Planning meet on Discord the night before demos to run through our demo routine
+
+## TA Meeting
+- For demoing one needs to hook up an HDMI cable
+- There is a tablet with buttons to turn on projector and HDMI connection
+
+
+</details>
