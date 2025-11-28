@@ -62,4 +62,5 @@
 - Rayyan making sure notifications disappear after being removed from an event
 - Rayyan is also adding functionality to ensure users don't appear in both "selected" and "enrolled"
 - Ash will fix notification deletion crash bug
+
 </details>
