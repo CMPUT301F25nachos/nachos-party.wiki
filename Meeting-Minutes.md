@@ -254,6 +254,7 @@ Attendees: Ash, Rayyan, Samuel, Seb, Reon, Darius
 
 <details>
 <summary><strong>Meeting 6 - November 27, 2025</summary></strong>
+
 ## Dev Planning
 - Darius rewrote splash activity so users are properly kicked off the app after being removed by admin
 - Planning meet on Discord the night before demos to run through our demo routine
