@@ -49,6 +49,8 @@
 
 <details>
 <summary><strong>Week 4: November 16th - November 22nd</strong></summary>
+
+**Assignments**
 - Samu will handle US 02.06.04 immediately
 - Seb will start soon after on user stories
 - Everyone else is flexible over the next week or two
@@ -58,8 +60,8 @@
 
 <details>
 <summary><strong>Week 5: November 23rd - November 30th</strong></summary>
-**Assignments** 
 
+**Assignments**
 - Everyone finishing their assigned user stories
 - Rayyan making sure notifications disappear after being removed from an event
 - Rayyan is also adding functionality to ensure users don't appear in both "selected" and "enrolled"
